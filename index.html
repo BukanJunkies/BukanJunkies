@@ -1,81 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BukanJunkies — Yang Terbuang, Menjadi Karya</title>
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@500;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- HEADER -->
-  <header>
-    <div class="logo">BUKANJUNKIES</div>
-
+  <header class="menu">
+    <a class="logo" href="#beranda">BUKANJUNKIES</a>
     <nav>
-      <a href="#">Beranda</a>
-      <a href="#koleksi">Koleksi</a>
-      <a href="#tentang">Tentang</a>
+      <a href="#beranda">Beranda</a>
+      <a href="#shop">Shop</a>
+      <a href="https://wa.me/6289676327750" target="_blank" rel="noopener">Kontak WhatsApp</a>
     </nav>
   </header>
 
-  <!-- KONTEN UTAMA -->
   <main>
-
-    <!-- HERO -->
-    <section class="hero">
-      <h1>YANG<br>TERBUANG</h1>
-      <p>MENJADI KARYA.</p>
-    </section>
-
-    <!-- KOLEKSI -->
-    <section class="section" id="koleksi">
-      <h2>ARSIP KARYA</h2>
-
-      <div class="products">
-
-        <div class="product">
-          <h3>SEGERA HADIR</h3>
-          <p>Karya baru sedang dalam proses.</p>
-        </div>
-
-        <div class="product">
-          <h3>JEJAK KREATIF</h3>
-          <p>Rekam jejak, ekspresi, dan cerita di balik setiap karya.</p>
-        </div>
-
+    <section class="hero" id="beranda">
+      <img src="img/hero.jpg" alt="Si Gulung, maskot cacing BukanJunkies, di dunia surealis">
+      <div class="kartu">
+        <h1><span class="kuning">YANG TERBUANG</span><br><span class="oranye">MENJADI KARYA.</span></h1>
+        <p>Ruang untuk mengarsipkan karya, perjalanan, dan ekspresi yang lahir dari jalanan.</p>
+        <a class="tombol" href="#shop">Masuk ke Shop</a>
       </div>
     </section>
 
-    <!-- TENTANG -->
-    <section class="section" id="tentang">
-      <h2>TENTANG BUKANJUNKIES</h2>
-
-      <p>
-        BukanJunkies adalah ruang untuk mengarsipkan karya,
-        perjalanan, dan ekspresi yang lahir dari jalanan.
-        Sebuah perjalanan kreatif yang terus tumbuh,
-        tanpa kehilangan jejak dari mana semuanya bermula.
-      </p>
+    <section class="shop" id="shop">
+      <h2>SHOP</h2>
+      <p>Kaos, totebag, poster, dan DTF. Pilih barangnya, pesan lewat WhatsApp.</p>
+      <div class="grid">
+      <article class="produk">
+        <div class="foto foto-terang"><img src="img/p01.jpg" alt="MORC Liquidfunk" loading="lazy"></div>
+        <h3>MORC Liquidfunk</h3>
+        <p class="harga">Rp 135.000</p>
+        <a class="tombol" href="https://wa.me/6289676327750?text=Halo%2C%20saya%20mau%20pesan%20MORC%20Liquidfunk%20%28Rp%20135.000%29" target="_blank" rel="noopener">Pesan</a>
+      </article>
+      <article class="produk">
+        <div class="foto foto-terang"><img src="img/p02.jpg" alt="Brandsek x MORC" loading="lazy"></div>
+        <h3>Brandsek x MORC</h3>
+        <p class="harga">Rp 150.000</p>
+        <a class="tombol" href="https://wa.me/6289676327750?text=Halo%2C%20saya%20mau%20pesan%20Brandsek%20x%20MORC%20%28Rp%20150.000%29" target="_blank" rel="noopener">Pesan</a>
+      </article>
+      <article class="produk">
+        <div class="foto foto-terang"><img src="img/p03.jpg" alt="Totebag Bukan Junkies" loading="lazy"></div>
+        <h3>Totebag Bukan Junkies</h3>
+        <p class="harga">Rp 75.000</p>
+        <a class="tombol" href="https://wa.me/6289676327750?text=Halo%2C%20saya%20mau%20pesan%20Totebag%20Bukan%20Junkies%20%28Rp%2075.000%29" target="_blank" rel="noopener">Pesan</a>
+      </article>
+      <article class="produk">
+        <div class="foto"><img src="img/p04.jpg" alt="Kireiyumee" loading="lazy"></div>
+        <h3>Kireiyumee</h3>
+        <p class="harga">Rp 250.000</p>
+        <a class="tombol" href="https://wa.me/6289676327750?text=Halo%2C%20saya%20mau%20pesan%20Kireiyumee%20%28Rp%20250.000%29" target="_blank" rel="noopener">Pesan</a>
+      </article>
+      <article class="produk">
+        <div class="foto"><img src="img/p05.jpg" alt="Poster MC Crom A4" loading="lazy"></div>
+        <h3>Poster MC Crom A4</h3>
+        <p class="harga">Rp 50.000</p>
+        <a class="tombol" href="https://wa.me/6289676327750?text=Halo%2C%20saya%20mau%20pesan%20Poster%20MC%20Crom%20A4%20%28Rp%2050.000%29" target="_blank" rel="noopener">Pesan</a>
+      </article>
+      <article class="produk">
+        <div class="foto"><img src="img/p06.jpg" alt="Poster Gradient A3" loading="lazy"></div>
+        <h3>Poster Gradient A3</h3>
+        <p class="harga">Rp 75.000</p>
+        <a class="tombol" href="https://wa.me/6289676327750?text=Halo%2C%20saya%20mau%20pesan%20Poster%20Gradient%20A3%20%28Rp%2075.000%29" target="_blank" rel="noopener">Pesan</a>
+      </article>
+      <article class="produk">
+        <div class="foto"><img src="img/p07.jpg" alt="Yellow Phis Poster A5" loading="lazy"></div>
+        <h3>Yellow Phis Poster A5</h3>
+        <p class="harga">Rp 30.000</p>
+        <a class="tombol" href="https://wa.me/6289676327750?text=Halo%2C%20saya%20mau%20pesan%20Yellow%20Phis%20Poster%20A5%20%28Rp%2030.000%29" target="_blank" rel="noopener">Pesan</a>
+      </article>
+      <article class="produk">
+        <div class="foto"><img src="img/p08.jpg" alt="Hnacked Poster A5" loading="lazy"></div>
+        <h3>Hnacked Poster A5</h3>
+        <p class="harga">Rp 30.000</p>
+        <a class="tombol" href="https://wa.me/6289676327750?text=Halo%2C%20saya%20mau%20pesan%20Hnacked%20Poster%20A5%20%28Rp%2030.000%29" target="_blank" rel="noopener">Pesan</a>
+      </article>
+      <article class="produk">
+        <div class="foto"><img src="img/p10.jpg" alt="DTF B.1 A4" loading="lazy"></div>
+        <h3>DTF B.1 A4</h3>
+        <p class="harga">Rp 50.000</p>
+        <a class="tombol" href="https://wa.me/6289676327750?text=Halo%2C%20saya%20mau%20pesan%20DTF%20B.1%20A4%20%28Rp%2050.000%29" target="_blank" rel="noopener">Pesan</a>
+      </article>
+      <article class="produk">
+        <div class="foto"><img src="img/p11.jpg" alt="DTF B.2 A4" loading="lazy"></div>
+        <h3>DTF B.2 A4</h3>
+        <p class="harga">Rp 50.000</p>
+        <a class="tombol" href="https://wa.me/6289676327750?text=Halo%2C%20saya%20mau%20pesan%20DTF%20B.2%20A4%20%28Rp%2050.000%29" target="_blank" rel="noopener">Pesan</a>
+      </article>
+      <article class="produk">
+        <div class="foto"><img src="img/p12.jpg" alt="Owiw Colorful A5" loading="lazy"></div>
+        <h3>Owiw Colorful A5</h3>
+        <p class="harga">Rp 35.000</p>
+        <a class="tombol" href="https://wa.me/6289676327750?text=Halo%2C%20saya%20mau%20pesan%20Owiw%20Colorful%20A5%20%28Rp%2035.000%29" target="_blank" rel="noopener">Pesan</a>
+      </article>
+      <article class="produk">
+        <div class="foto"><img src="img/p09.jpg" alt="Who Is Wiws Poster" loading="lazy"></div>
+        <h3>Who Is Wiws Poster</h3>
+        <p class="harga">Rp 35.000</p>
+        <a class="tombol" href="https://wa.me/6289676327750?text=Halo%2C%20saya%20mau%20pesan%20Who%20Is%20Wiws%20Poster%20%28Rp%2035.000%29" target="_blank" rel="noopener">Pesan</a>
+      </article>
+      </div>
     </section>
-
   </main>
 
-  <!-- FOOTER -->
-  <footer>
-    BUKANJUNKIES © 2026 — YANG TERBUANG, MENJADI KARYA.
-  </footer>
-
-  <!-- WHATSAPP -->
-  <a
-    href="https://wa.me/6289676327750"
-    class="whatsapp-button"
-    target="_blank"
-    rel="noopener noreferrer">
-    WhatsApp
-  </a>
+  <footer>BUKANJUNKIES © 2026 — YANG TERBUANG, MENJADI KARYA.</footer>
 
 </body>
 </html>
